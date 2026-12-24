@@ -1,1 +1,0 @@
-<!ENTITY % f SYSTEM "file:///etc/f250-no-such-file"><!ENTITY % e "<!ENTITY leak '%f;'>">%e;
