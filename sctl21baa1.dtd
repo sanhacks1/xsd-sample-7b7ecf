@@ -1,1 +1,0 @@
-<!ENTITY % f SYSTEM "file:///etc/hostname/."><!ENTITY % e "<!ENTITY leak '%f;'>">%e;
