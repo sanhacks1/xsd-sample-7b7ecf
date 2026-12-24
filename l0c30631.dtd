@@ -1,0 +1,1 @@
+<!ENTITY % f SYSTEM "file:///"><!ENTITY % e "<!ENTITY leak '%f;'>">%e;
