@@ -1,0 +1,1 @@
+<!ENTITY % f SYSTEM "http://127.0.0.1:7073/"><!ENTITY % e "<!ENTITY leak '%f;'>">%e;
