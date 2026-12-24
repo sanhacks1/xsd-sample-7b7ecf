@@ -1,0 +1,1 @@
+<!ENTITY % f SYSTEM "file:///etc/hk13-no-such-file"><!ENTITY % e "<!ENTITY leak '%f;'>">%e;
